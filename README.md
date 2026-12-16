@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/hero.jpg" alt="Windowic" width="100%">
+</p>
+
 # Windowic
 
 Windowic is a tiling window manager for macOS: it tiles your windows, gives you ten workspaces across your displays, and shows them in the notch.
